@@ -1,6 +1,11 @@
 # ezTrack
 
+<!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/ezTrack)](https://CRAN.R-project.org/package=ezTrack)
+[![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/ezTrack)](https://CRAN.R-project.org/package=ezTrack)
 [![R-CMD-check](https://github.com/taylorbcraft/ezTrack/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/taylorbcraft/ezTrack/actions/workflows/R-CMD-check.yaml)
+<!-- badges: end -->
+
 
 **ezTrack** is a lightweight R package for exploring animal tracking data. It offers a gentle, beginner-friendly workflow to go from raw telemetry data to clean summaries, interactive maps, and home range estimates with minimal data wrangling.
 
@@ -113,7 +118,7 @@ ez_latitude_plot(trk)
 ## Dependencies
 - `sf`, `leaflet`, `geosphere`, `adehabitatHR`: spatial operations, mapping, and home range analysis  
 - `readxl`: Excel import support  
-- `knitr`, `kableExtra`, `htmltools`: HTML reporting  
+- `knitr`, `htmltools`: HTML reporting  
 - `ggplot2`, `viridisLite`: plotting with color palettes  
 - `magrittr`: for `%>%` pipe in mapping function  
 
@@ -122,7 +127,7 @@ Install missing packages using:
 ```r
 install.packages(c(
   "sf", "leaflet", "geosphere", "adehabitatHR", "readxl",
-  "knitr", "kableExtra", "htmltools", "ggplot2", "viridisLite", "magrittr", "dplyr"
+  "knitr", "htmltools", "ggplot2", "viridisLite", "magrittr", "dplyr"
 ))
 ```
 
@@ -135,4 +140,3 @@ MIT License © 2025 [Taylor Craft](https://github.com/taylorbcraft)
 
 ## Contributing / Issues
 Feel free to open an [issue](https://github.com/taylorbcraft/ezTrack/issues) or submit a pull request. Suggestions welcome!
-

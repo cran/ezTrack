@@ -19,10 +19,10 @@ tracks <- ez_track(
 ## -----------------------------------------------------------------------------
 tracks_manual <- ez_track(
   data = godwit_tracks,
-  id = 'individual.local.identifier',
-  timestamp = 'timestamp',
-  x = 'location.long',
-  y = 'location.lat',
+  id = "individual.local.identifier",
+  timestamp = "timestamp",
+  x = "location.long",
+  y = "location.lat"
 )
 
 ## -----------------------------------------------------------------------------
